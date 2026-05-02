@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { Dumbbell, MapPin, Phone, Mail } from "lucide-react";
+import Image from "next/image";
+import { MapPin, Phone, Mail } from "lucide-react";
 
 export default function Footer() {
   return (
@@ -8,8 +9,14 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
           {/* Brand */}
           <div className="space-y-6">
-            <Link href="/" className="flex items-center gap-2">
-              <Dumbbell className="text-primary w-8 h-8" />
+            <Link href="/" className="flex items-center gap-3">
+              <Image 
+                src="/logo.png" 
+                alt="ATF Gym Logo" 
+                width={40} 
+                height={40} 
+                className="object-contain"
+              />
               <span className="text-2xl font-bold tracking-tighter text-white">
                 ATF<span className="text-primary">GYM</span>
               </span>
@@ -18,14 +25,17 @@ export default function Footer() {
               Bhubaneswar's most advanced fitness destination. We provide 24/7 access, world-class equipment, and expert trainers to help you transform your body and life.
             </p>
             <div className="flex gap-4">
-              <a href="#" className="w-10 h-10 rounded-full bg-gray-dark flex items-center justify-center text-gray-400 hover:text-primary hover:bg-gray-light transition-all font-bold">
-                IG
+              <a href="https://www.instagram.com/jagamara_alltimefitness1.0?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noreferrer" className="w-10 h-10 rounded-full bg-gray-dark flex items-center justify-center text-gray-400 hover:text-primary hover:bg-gray-light transition-all font-bold">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-5 h-5">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                </svg>
               </a>
-              <a href="#" className="w-10 h-10 rounded-full bg-gray-dark flex items-center justify-center text-gray-400 hover:text-primary hover:bg-gray-light transition-all font-bold">
-                FB
-              </a>
-              <a href="#" className="w-10 h-10 rounded-full bg-gray-dark flex items-center justify-center text-gray-400 hover:text-primary hover:bg-gray-light transition-all font-bold">
-                TW
+              <a href="https://www.facebook.com/share/1Au37Nscjc/?mibextid=wwXIfr" target="_blank" rel="noreferrer" className="w-10 h-10 rounded-full bg-gray-dark flex items-center justify-center text-gray-400 hover:text-primary hover:bg-gray-light transition-all font-bold">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-5 h-5">
+                  <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                </svg>
               </a>
             </div>
           </div>
@@ -34,7 +44,7 @@ export default function Footer() {
           <div>
             <h3 className="text-white font-bold mb-6 text-lg">Quick Links</h3>
             <ul className="space-y-4">
-              {["Home", "About Us", "Programs", "Trainers", "Pricing", "Contact"].map((link) => (
+              {["Home", "About Us", "Programs", "Trainers", "Contact"].map((link) => (
                 <li key={link}>
                   <Link href={`/${link.toLowerCase().replace(" ", "-")}`} className="text-gray-400 hover:text-primary transition-colors text-sm flex items-center gap-2">
                     <span className="w-1 h-1 rounded-full bg-primary opacity-0 hover:opacity-100 transition-opacity" />
@@ -62,10 +72,10 @@ export default function Footer() {
           {/* Contact Info */}
           <div>
             <h3 className="text-white font-bold mb-6 text-lg">Contact Us</h3>
-            <ul className="space-y-4">
+            <ul className="space-y-6">
               <li className="flex items-start gap-3">
                 <MapPin className="w-5 h-5 text-primary shrink-0 mt-0.5" />
-                <span className="text-gray-400 text-sm">1068, ITER College Rd, Jagmohan Nagar, Bhubaneswar, Odisha 751019, India</span>
+                <span className="text-gray-400 text-sm leading-relaxed">1068, ITER College Rd, Jagmohan Nagar, Bhubaneswar, Odisha 751019, India</span>
               </li>
               <li className="flex items-center gap-3">
                 <Phone className="w-5 h-5 text-primary shrink-0" />

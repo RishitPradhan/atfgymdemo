@@ -94,7 +94,7 @@ export default function AboutPage() {
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              className="space-y-8"
+              className="space-y-8 order-last md:order-first"
             >
               <div>
                 <div className="flex items-center gap-4 mb-4">
@@ -133,7 +133,7 @@ export default function AboutPage() {
               initial={{ opacity: 0, scale: 0.9 }}
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true }}
-              className="relative h-[600px] rounded-3xl overflow-hidden border border-gray-light"
+              className="relative h-[400px] md:h-[600px] rounded-3xl overflow-hidden border border-gray-light order-first md:order-last"
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src="/gymint.png" alt="Gym Interior" className="w-full h-full object-cover" />
